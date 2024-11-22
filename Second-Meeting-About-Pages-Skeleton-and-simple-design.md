@@ -12,7 +12,7 @@
 
 ---
 
-## Meeting Minutes 
+## Meeting Minutes (1/11/2024)
 
 - Discussed HTML and CSS setup for each page.  
 - Faced a lot of problem with CSS to design responsively
