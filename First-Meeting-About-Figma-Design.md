@@ -17,8 +17,8 @@
 
 ## Meeting Minutes
 
-- Reviewed Figma designs and finalized changes.  
-- Discussed HTML and CSS setup for each page.  
-- Decided to use Tailwind CSS for faster styling and responsiveness.  
+- Ensured about proper UX
+- Solved Figma designing problem
+- Reviewed Figma designs and finalized changes
 
 ---
